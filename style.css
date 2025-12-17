@@ -1,0 +1,79 @@
+
+
+body{
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    display: grid;
+    background-color: #1b244a;
+    padding: 40px;
+    max-width: 500px;
+    height: auto;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto auto auto auto;
+    gap: 12px;
+    margin: 0 auto;
+}
+
+button {
+    color: #9AABD8;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    background-color: #1b244a;
+    padding: 5px;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+}
+
+.home {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.guest {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.end {
+    grid-column: 1 / -1;
+    grid-row: 2;
+}
+
+.winner {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    text-align: center;
+    padding: 0;
+}
+.reset {
+    grid-column: 1 / -1;
+    grid-row: 4;
+}
+
+
+h2 {
+    color: #f94f6d;
+    font-size: 90px;
+    background-color: black;
+    padding: 10px;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    border-radius: 5px;
+}
+h1,p{
+    color: #EEEEEE;
+    font-size: 40px;
+    font-family: "Roboto", sans-serif;
+
+}
+
+#end_btn, #reset_btn {
+    font-size: 50px;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+
+    
+    
+}
+
